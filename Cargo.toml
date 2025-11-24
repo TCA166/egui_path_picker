@@ -11,7 +11,7 @@ keywords = ["egui", "egui-widget", "filesystem", "gui", "input"]
 categories = ["gui"]
 
 [dependencies]
-egui = "0.32.1"
+egui = "0.33.2"
 
 [workspace]
 members = ["example"]
